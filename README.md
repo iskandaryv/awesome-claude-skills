@@ -45,6 +45,7 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 
 ## Domain skill packs
 
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer). Audits websites, checks broken links, and drafts structured data in Claude Code. *(MIT)*
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing: CRO, copywriting, SEO, analytics — for Claude Code and other agents. *(★ 51k · updated 2026-09-05 · MIT)*
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — Game development skills: Godot, Unity, Unreal, Phaser. *(★ 1k · updated 2026-09-10 · Apache-2.0)*
 - [microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills) — Microsoft's plugin marketplace for Power Platform development. *(★ 908 · updated 2026-09-22 · MIT)*
