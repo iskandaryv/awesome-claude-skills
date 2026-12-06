@@ -53,6 +53,7 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 - [arpitg1304/robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) — Robotics skills for production-grade code. *(★ 366 · updated 2026-08-12 · Apache-2.0)*
 - [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) — OSINT and recon skills, including secret-pattern detection. *(★ 3k · updated 2026-08-30 · MIT)*
 - [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) — E-commerce visual copywriting SOP (Chinese). *(★ 800 · updated 2026-09-17 · MIT)*
+- [Ecommerce Email Marketing Specialist](https://github.com/email-marketing-skills-hub/email-marketing-skills/tree/main/skills/ecommerce-email-marketing-specialist) — MIT-licensed Claude Code skill for planning ecommerce campaigns, segments, welcome flows, and cart recovery emails.
 - [jzOcb/writing-style-skill](https://github.com/jzOcb/writing-style-skill) — Writing-style skill template with auto-learning. *(★ 270 · updated 2026-03-24)*
 
 ## Behaviour and configuration
