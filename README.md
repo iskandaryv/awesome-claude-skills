@@ -54,6 +54,7 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 - [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) — OSINT and recon skills, including secret-pattern detection. *(★ 3k · updated 2026-08-30 · MIT)*
 - [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) — E-commerce visual copywriting SOP (Chinese). *(★ 800 · updated 2026-09-17 · MIT)*
 - [jzOcb/writing-style-skill](https://github.com/jzOcb/writing-style-skill) — Writing-style skill template with auto-learning. *(★ 270 · updated 2026-03-24)*
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) — Prepaid spend-only agent skill (`imba-agent`) and Streamable HTTP MCP servers for virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT crypto address screening with zero crypto-withdrawal endpoints. *(MIT)*
 
 ## Behaviour and configuration
 
