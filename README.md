@@ -65,7 +65,8 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 
 - [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) — Plugin that shows context usage and activity live. *(★ 28k · updated 2026-09-19 · MIT)*
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — Desktop switcher for Claude Code / Codex providers, keys and base URLs. *(★ 134k · updated 2026-09-22 · MIT)*
-- [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) — Use Codex from inside Claude Code for reviews and delegation. *(★ 33k · updated 2026-07-08 · Apache-2.0)*
+- [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Use Codex from inside Claude Code for reviews and delegation. *(★ 33k · updated 2026-07-08 · Apache-2.0)*
+- [ApatheticMioz/clawguard](https://github.com/ApatheticMioz/clawguard) - Zero-dependency security scanner for agent infrastructure: audits harness configs, MCP server definitions, and SKILL.md files; ships as a skill and an MCP server. *(★ 0 · updated 2026-12-12 · MIT)*
 
 ## Install a skill
 
