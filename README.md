@@ -46,6 +46,7 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 ## Domain skill packs
 
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing: CRO, copywriting, SEO, analytics — for Claude Code and other agents. *(★ 51k · updated 2026-09-05 · MIT)*
+- [moonlitnayeem/fairvalid-ai](https://github.com/moonlitnayeem/fairvalid-ai) — Email-verification and FairMatch lead-workflow skills for Claude Code, Codex and Gemini CLI, using a FairValid account with 300 shared monthly free credits before paid additional use.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — Game development skills: Godot, Unity, Unreal, Phaser. *(★ 1k · updated 2026-09-10 · Apache-2.0)*
 - [microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills) — Microsoft's plugin marketplace for Power Platform development. *(★ 908 · updated 2026-09-22 · MIT)*
 - [data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development) — Power BI skills and agents. *(★ 923 · updated 2026-09-19 · GPL-3.0)*
