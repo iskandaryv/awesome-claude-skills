@@ -37,6 +37,7 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 - [mhattingpete/claude-skills-marketplace](https://github.com/mhattingpete/claude-skills-marketplace) — Software-engineering workflow skills: git automation, reviews, releases. *(★ 676 · updated 2026-07-25 · Apache-2.0)*
 - [ananddtyagi/cc-marketplace](https://github.com/ananddtyagi/cc-marketplace) — A minimal marketplace repo — useful as a template for hosting your own. *(★ 689 · updated 2026-01-18)*
 - [mxyhi/ok-skills](https://github.com/mxyhi/ok-skills) — Curated coding-agent skills plus AGENTS.md playbooks. *(★ 490 · updated 2026-09-20 · Apache-2.0)*
+- [costa-marcello/repertoire](https://github.com/costa-marcello/repertoire) - Graded skills for Claude Code and Cowork, each one tested against having no skill at all. Targets Claude Code and Cowork.
 
 ## Design and frontend
 
