@@ -54,7 +54,7 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 - [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) — OSINT and recon skills, including secret-pattern detection. *(★ 3k · updated 2026-08-30 · MIT)*
 - [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) — E-commerce visual copywriting SOP (Chinese). *(★ 800 · updated 2026-09-17 · MIT)*
 - [jzOcb/writing-style-skill](https://github.com/jzOcb/writing-style-skill) — Writing-style skill template with auto-learning. *(★ 270 · updated 2026-03-24)*
-- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) — GTM and sales: B2B prospect lists, contact enrichment and email verification, account research and CRM cleanup, for Claude, ChatGPT and Cursor. *(★ 1 · updated 2026-12-06 · MIT)*
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - GTM and sales: B2B prospect lists, contact enrichment and email verification, account research and CRM cleanup, for Claude, ChatGPT and Cursor. *(★ 1 · updated 2026-12-06 · MIT)*
 
 ## Behaviour and configuration
 
