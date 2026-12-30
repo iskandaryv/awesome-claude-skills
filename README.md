@@ -42,6 +42,7 @@ A curated list of **Claude Skills**, **Claude Code plugins**, marketplaces and t
 
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — Design-intelligence skill for building professional UI; one of the most installed skills there is. *(★ 130k · updated 2026-09-21 · MIT)*
 - [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) — List of DESIGN.md and SKILL.md design skill files. *(★ 3k · updated 2026-06-28 · MIT)*
+- [hangry-software/visual-diff-gate-lite](https://github.com/hangry-software/visual-diff-gate-lite) — Agent Skill that verifies visual claims against real captures, returning MATCH, DEFECT, or UNVERIFIED across eight defect classes; targets Meta Muse and any SKILL.md-format harness. *(★ 0 · updated 2026-12-13 · MIT)*
 
 ## Domain skill packs
 
